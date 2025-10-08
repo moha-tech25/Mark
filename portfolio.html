@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Marketing Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Marketing <span>Digital</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Notre Portfolio</h1>
+            <p>Découvrez nos réalisations et les résultats obtenus pour nos clients</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <section class="portfolio-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="filter-btn" data-filter="saas">SaaS</button>
+                <button class="filter-btn" data-filter="local">Business Local</button>
+                <button class="filter-btn" data-filter="corporate">Corporate</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid-section">
+        <div class="container">
+            <div class="portfolio-items">
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            E-commerce Fashion
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Boutique de Mode en Ligne</h3>
+                        <p class="portfolio-category">E-commerce</p>
+                        <p>Augmentation de 150% du trafic et 80% des ventes en 3 mois grâce à une stratégie SEO et publicitaire ciblée.</p>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">+150%</span>
+                                <span class="stat-label">Trafic</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">+80%</span>
+                                <span class="stat-label">Ventes</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">6 mois</span>
+                                <span class="stat-label">Durée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="saas">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            SaaS B2B
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Plateforme SaaS B2B</h3>
+                        <p class="portfolio-category">SaaS</p>
+                        <p>Acquisition de 5000 leads qualifiés en 2 mois via des campagnes LinkedIn et Google Ads ciblées.</p>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">5000</span>
+                                <span class="stat-label">Leads</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">35%</span>
+                                <span class="stat-label">Taux de conversion</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">2 mois</span>
+                                <span class="stat-label">Durée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="local">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            Restaurant Paris
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Restaurant Gastronomique</h3>
+                        <p class="portfolio-category">Business Local</p>
+                        <p>Augmentation de 200% des réservations en ligne grâce à une stratégie de marketing local et gestion des avis.</p>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">+200%</span>
+                                <span class="stat-label">Réservations</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">4.8/5</span>
+                                <span class="stat-label">Avis Google</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">3 mois</span>
+                                <span class="stat-label">Durée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="corporate">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            Entreprise Tech
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Entreprise Technologique</h3>
+                        <p class="portfolio-category">Corporate</p>
+                        <p>Stratégie de contenu et référencement qui a généré 300% d'augmentation du trafic organique en 8 mois.</p>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">+300%</span>
+                                <span class="stat-label">Trafic organique</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">#1</span>
+                                <span class="stat-label">Mots-clés</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">8 mois</span>
+                                <span class="stat-label">Durée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            Beauté & Cosmétiques
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Marque de Cosmétiques</h3>
+                        <p class="portfolio-category">E-commerce</p>
+                        <p>Campagne Instagram réussie avec un ROI de 450% et augmentation de 120% des ventes en ligne.</p>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">450%</span>
+                                <span class="stat-label">ROI</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">+120%</span>
+                                <span class="stat-label">Ventes</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">4 mois</span>
+                                <span class="stat-label">Durée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="saas">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            App Mobile
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Application Mobile</h3>
+                        <p class="portfolio-category">SaaS</p>
+                        <p>Lancement réussi avec 50,000 téléchargements en premier mois et taux de rétention de 65% après 30 jours.</p>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">50K</span>
+                                <span class="stat-label">Téléchargements</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">65%</span>
+                                <span class="stat-label">Rétention</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">1 mois</span>
+                                <span class="stat-label">Durée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à obtenir des résultats similaires?</h2>
+                <p>Contactez-nous pour discuter de votre projet</p>
+                <a href="contact.html" class="btn">Démarrer un projet</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Marketing Digital</h3>
+                    <p>Votre partenaire de confiance pour toutes vos stratégies de marketing en ligne.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Nos services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#seo">SEO & Référencement</a></li>
+                        <li><a href="services.html#publicite">Publicité en ligne</a></li>
+                        <li><a href="services.html#contenu">Création de contenu</a></li>
+                        <li><a href="services.html#reseaux-sociaux">Réseaux sociaux</a></li>
+                        <li><a href="services.html#email">Email marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Avenue du Digital, 75000 Paris</li>
+                        <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                        <li><i class="fas fa-envelope"></i> contact@marketingdigital.fr</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Marketing Digital. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
